@@ -182,7 +182,7 @@ int main()
                  << "2 - Calculate y on [a, b] (keyboard)" << endl
                  << "3 - Calculate y on [a, b] (parameters from file)" << endl
                  << "0 - Exit" << endl;
-            int choice = readValue<int>("Your choice: ");
+            int choice = readValue<int>("Select menu item: ");
             if (choice == 0)
                 return 0;
             else if (choice == 1)
